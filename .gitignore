@@ -1,0 +1,10 @@
+nyxor_config.json
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+.dist/
+.pytest_cache/
+*.log
+nyxor_config.json

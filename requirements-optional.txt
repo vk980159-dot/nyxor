@@ -1,0 +1,9 @@
+# Server-side text-to-speech (desktop installs)
+pyttsx3>=2.90
+
+# Local speech-to-text (heavy; requires ffmpeg on PATH)
+openai-whisper>=20240930
+
+# PNG icon generation and tests
+pillow>=10.1
+pytest>=8.0
